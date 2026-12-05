@@ -5,7 +5,6 @@ export interface NavItem {
   label: string;
   slug: string;
   code: string;
-  transitionVariant: 'default' | 'diagonal' | 'stripes' | 'cards';
 }
 
 export interface UiDictionary {
@@ -136,16 +135,16 @@ export interface UiDictionary {
 
 export const UI: Record<Locale, UiDictionary> = {
   'pt-br': {
-    brandTagline: 'Backend Java · React · IA & Automações',
+    brandTagline: 'Backend Java · React · Automações',
     skipToContent: 'Ir para o conteúdo principal',
     nav: [
-      { key: 'home', label: 'Início', slug: '', code: '01', transitionVariant: 'default' },
-      { key: 'projects', label: 'Projetos', slug: 'projects', code: '02', transitionVariant: 'diagonal' },
-      { key: 'experience', label: 'Experiência', slug: 'experience', code: '03', transitionVariant: 'stripes' },
-      { key: 'skills', label: 'Stack', slug: 'skills', code: '04', transitionVariant: 'cards' },
-      { key: 'about', label: 'Sobre', slug: 'about', code: '05', transitionVariant: 'stripes' },
-      { key: 'services', label: 'Serviços', slug: 'services', code: '06', transitionVariant: 'diagonal' },
-      { key: 'contact', label: 'Contato', slug: 'contact', code: '07', transitionVariant: 'cards' },
+      { key: 'home', label: 'Início', slug: '', code: '01' },
+      { key: 'projects', label: 'Projetos', slug: 'projects', code: '02' },
+      { key: 'experience', label: 'Experiência', slug: 'experience', code: '03' },
+      { key: 'skills', label: 'Stack', slug: 'skills', code: '04' },
+      { key: 'about', label: 'Sobre', slug: 'about', code: '05' },
+      { key: 'services', label: 'Serviços', slug: 'services', code: '06' },
+      { key: 'contact', label: 'Contato', slug: 'contact', code: '07' },
     ],
     controls: {
       languageLabel: 'Idioma',
@@ -154,42 +153,42 @@ export const UI: Record<Locale, UiDictionary> = {
     },
     home: {
       kicker: 'Victor Gabriel · Backend & Full Stack',
-      headlineLine1: 'Backends em Java,',
-      headlineLine2: 'interfaces em React e',
-      headlineAccent: 'automações na prática.',
+      headlineLine1: 'Comecei no suporte de TI,',
+      headlineLine2: 'hoje escrevo os sistemas',
+      headlineAccent: 'que tiram o trabalho manual.',
       summary:
-        'Sou o Victor, estudante de Análise e Desenvolvimento de Sistemas na UTFPR. Trabalho principalmente com Java e Spring Boot no backend e React com TypeScript no frontend. Uso IA no dia a dia para acelerar entregas, automatizar serviços e prototipar mais rápido — sempre com foco em resolver problemas reais de operação.',
+        'Sou o Victor, tenho 21 anos e estudo Análise e Desenvolvimento de Sistemas na UTFPR. Trabalho principalmente com Java e Spring Boot no backend e com React e TypeScript no frontend. Também uso IA para prototipar e automatizar mais rápido, sem deixar de lado testes e arquitetura. Os projetos de que mais gosto são os que nascem de um problema real do trabalho.',
       specializationLabel: 'Resumo',
       specializationText:
         'Java 21, Spring Boot, React, TypeScript, APIs REST, webhooks, integrações com WhatsApp/ERPs, PostgreSQL, Docker e automações com IA.',
-      primaryCta: 'Ver Projeto Principal',
-      resumeCta: 'Baixar Currículo (PDF)',
-      featuredTitle: 'Projeto em Destaque',
+      primaryCta: 'Ver o projeto principal',
+      resumeCta: 'Baixar currículo (PDF)',
+      featuredTitle: 'Projeto em destaque',
       featuredSubtitle:
-        'Plataforma que desenvolvi do zero unindo confirmações no WhatsApp, acesso por QR Code em catracas, conciliação financeira e chamados de TI — rodou por ~3 meses em ambiente real (ciclo já encerrado).',
+        'Um sistema que fiz do zero e que juntava confirmações de agendamento no WhatsApp, acesso por QR Code nas catracas, conciliação financeira e chamados de TI. Rodou por cerca de 3 meses em uso real e já foi encerrado.',
       viewCaseStudy: 'Ver detalhes',
       allProjectsCta: 'Ver todos os 7 projetos',
       otherProjectsTitle: 'Outros projetos concluídos',
       inDevTitle: 'Em desenvolvimento e planejamento',
       trajectoryTitle: 'Experiência e base técnica',
       trajectorySubtitle:
-        'Comecei em TI no suporte e na infraestrutura. Lidar de perto com rotinas manuais me levou a criar sistemas próprios para resolver os gargalos da operação.',
+        'Comecei no suporte e na infraestrutura de TI. De tanto ver as mesmas tarefas manuais se repetirem todo dia, passei a criar sistemas para resolver isso.',
       trajectoryCta: 'Ver experiência completa',
-      skillsTitle: 'Stack Principal',
+      skillsTitle: 'Stack principal',
       skillsSubtitle:
-        'Tecnologias e ferramentas que utilizo no dia a dia, do backend em Java e bancos relacionais até frontend, Docker e fluxos assistidos por IA.',
+        'O que eu uso no dia a dia: Java e bancos relacionais no backend, React no frontend, Docker e IA como ferramenta de apoio.',
       skillsCta: 'Ver stack completa',
       contactTitle: 'Vamos conversar?',
       contactSubtitle:
-        'Estou disponível para oportunidades como Desenvolvedor Backend Júnior ou Full Stack Júnior (Java, Spring Boot, React, TypeScript) e também para projetos sob medida.',
+        'Estou buscando vaga de Desenvolvedor Backend Júnior ou Full Stack Júnior (Java, Spring Boot, React, TypeScript). Também aceito projetos sob medida.',
       contactCta: 'Entrar em contato',
     },
     projects: {
       pageTitle: 'Projetos',
       pageSubtitle:
-        'Sistemas criados a partir de problemas reais de trabalho, produtos em andamento e iniciativas em fase de planejamento.',
+        'Sistemas que nasceram de problemas reais do meu trabalho, projetos meus em andamento e ideias que ainda estão no papel.',
       introNote:
-        'Cada projeto aqui tem um contexto claro: sistemas que nasceram de demandas reais em TI, produtos autorais em desenvolvimento ativo no GitHub e conceitos em planejamento estruturado.',
+        'Tem três tipos de projeto aqui: sistemas que fiz para resolver demandas reais de TI, projetos autorais que estou desenvolvendo no GitHub e conceitos que ainda estão só em planejamento.',
       statusLabels: {
         'concluded-operation': 'Ciclo encerrado · ~3 meses em operação real',
         collaborative: 'Projeto colaborativo',
@@ -199,16 +198,16 @@ export const UI: Record<Locale, UiDictionary> = {
       },
       flagshipBadge: 'Destaque',
       secondaryBadge: 'Web & Edge',
-      problemLabel: 'O Problema',
-      solutionLabel: 'A Solução',
-      roleLabel: 'Minha Atuação',
-      stackLabel: 'Stack Utilizada',
-      conceptScopeLabel: 'Pilares & Domínio',
-      metricsLabel: 'Resultados Documentados',
-      featuresLabel: 'Principais Recursos',
-      differentiatorsLabel: 'Os Três Grandes Diferenciais',
-      visualIdentityLabel: 'Identidade Própria & Direção Visual',
-      visionModulesLabel: 'Escopo Planejado & Evolução Modular',
+      problemLabel: 'O problema',
+      solutionLabel: 'A solução',
+      roleLabel: 'O que eu fiz',
+      stackLabel: 'Tecnologias',
+      conceptScopeLabel: 'Pilares e domínio',
+      metricsLabel: 'Resultados',
+      featuresLabel: 'Principais recursos',
+      differentiatorsLabel: 'Diferenciais',
+      visualIdentityLabel: 'Identidade visual',
+      visionModulesLabel: 'Escopo planejado',
       initialCoreLabel: 'Núcleo Inicial Planejado',
       futureExpansionLabel: 'Expansão Futura',
       architectureLabel: 'Arquitetura',
@@ -216,7 +215,7 @@ export const UI: Record<Locale, UiDictionary> = {
       implementedLabel: 'Implementado',
       inProgressLabel: 'Em andamento',
       plannedLabel: 'Próximos passos',
-      screenshotsLabel: 'Capturas do Sistema',
+      screenshotsLabel: 'Telas do sistema',
       zoomHint: 'Ampliar',
       closeLightbox: 'Fechar',
       publicShowcaseLabel: 'Ver showcase no GitHub',
@@ -226,55 +225,55 @@ export const UI: Record<Locale, UiDictionary> = {
     experience: {
       pageTitle: 'Experiência',
       pageSubtitle:
-        'Minha trajetória passando por suporte técnico, infraestrutura e desenvolvimento de sistemas.',
-      highlightsLabel: 'Principais entregas e rotina',
+        'Do suporte técnico e da infraestrutura até o desenvolvimento de sistemas.',
+      highlightsLabel: 'Entregas e rotina',
       educationTitle: 'Formação',
     },
     skills: {
-      pageTitle: 'Stack & Ferramentas',
+      pageTitle: 'Stack e ferramentas',
       pageSubtitle:
-        'Linguagens, frameworks, bancos de dados, infraestrutura e fluxo de trabalho com IA que aplico nos projetos.',
+        'Linguagens, frameworks, bancos de dados, infraestrutura e como eu uso IA nos projetos.',
       primaryTier: 'Stack principal',
       secondaryTier: 'Outras tecnologias usadas nos projetos',
     },
     services: {
-      pageTitle: 'Serviços & Projetos',
+      pageTitle: 'Serviços',
       pageSubtitle:
-        'Como posso ajudar com desenvolvimento sob medida, integrações entre sistemas e automações práticas.',
+        'Posso ajudar com sistemas sob medida, integração entre sistemas e automações.',
       scopeNote:
-        'Me conte qual é a demanda ou o gargalo do seu fluxo para desenharmos uma solução direta e sustentável.',
+        'Me conta qual é a sua demanda, ou onde o trabalho manual está pesando, e a gente pensa numa solução simples de manter.',
       ctaLabel: 'Conversar sobre um projeto',
     },
     about: {
-      pageTitle: 'Sobre Mim',
+      pageTitle: 'Sobre mim',
       pageSubtitle:
-        '21 anos, de Ponta Grossa (PR), estudante de ADS na UTFPR com foco em backend, full stack e automação.',
-      bioTitle: 'Um pouco da minha trajetória',
+        '21 anos, de Ponta Grossa (PR). Estudo ADS na UTFPR e trabalho com backend, full stack e automação.',
+      bioTitle: 'Como cheguei aqui',
       bioText:
-        'Minha formação técnica começou cedo em Informática pelo SENAI e passou por Administração e Logística — uma base que me ajuda muito a entender o negócio antes de escrever código. Comecei no mercado como estagiário de TI, atendendo suporte N1/N2, redes e manutenção de máquinas. Observando tarefas manuais se repetindo todo dia, passei a criar ferramentas próprias para automatizar esses fluxos: de um portal simples de chamados até plataformas completas em Java 21, Spring Boot, React, PostgreSQL e Docker. Hoje integro ferramentas de IA ao meu fluxo diário de engenharia para acelerar protótipos, automatizar serviços, revisar código e ganhar produtividade sem abrir mão de testes e boa arquitetura.',
-      educationTitle: 'Formação Acadêmica',
-      coursesTitle: 'Cursos & Bootcamps',
+        'Minha formação técnica começou cedo, em Informática pelo SENAI, e depois passou por Administração e Logística. Isso me ajuda a entender como o negócio funciona antes de escrever código. No mercado, comecei como estagiário de TI, no suporte N1/N2, em redes e na manutenção de máquinas. Vendo as mesmas tarefas manuais se repetirem todo dia, comecei a criar ferramentas para automatizar: primeiro um portal simples de chamados, depois plataformas completas em Java 21, Spring Boot, React, PostgreSQL e Docker. Hoje também uso IA no dia a dia, para prototipar, automatizar serviços e revisar código, mas sem abrir mão de testes e de uma boa arquitetura.',
+      educationTitle: 'Formação acadêmica',
+      coursesTitle: 'Cursos e bootcamps',
       languagesTitle: 'Idiomas',
     },
     contact: {
-      pageTitle: 'Contato & Currículo',
+      pageTitle: 'Contato e currículo',
       pageSubtitle:
-        'Canais diretos para vagas júnior, projetos freelance ou conversas técnicas sobre meu trabalho.',
-      directChannels: 'Canais Diretos',
+        'Meus canais para falar sobre vagas júnior, projetos freelance ou só bater um papo técnico.',
+      directChannels: 'Onde me encontrar',
       emailLabel: 'E-mail',
       copyEmail: 'Copiar e-mail',
       copiedEmail: 'Copiado',
       githubLabel: 'GitHub',
       linkedinLabel: 'LinkedIn',
       resumeTitle: 'Currículo (PDF)',
-      resumeDownload: 'Baixar Currículo (PT-BR)',
-      resumeAltNote: 'Versão em inglês também disponível para processos internacionais.',
+      resumeDownload: 'Baixar currículo (PT-BR)',
+      resumeAltNote: 'Também tenho o currículo em inglês, para processos internacionais.',
       availabilityTitle: 'Disponibilidade',
       availabilityText:
-        'Encerrei meu último vínculo em outubro de 2026 e estou disponível para início imediato em vagas de Desenvolvedor Backend Júnior ou Full Stack Júnior (Java, Spring Boot, React, TypeScript) — presencial, híbrido ou remoto.',
+        'Meu último vínculo terminou em outubro de 2026, então posso começar logo em vaga de Desenvolvedor Backend Júnior ou Full Stack Júnior (Java, Spring Boot, React, TypeScript), presencial, híbrida ou remota.',
     },
     footer: {
-      note: 'Vito.dev — Portfólio de Engenharia de Software.',
+      note: 'Vito.dev · Portfólio',
       rights: 'Victor Gabriel · Ponta Grossa, PR',
     },
     notFound: {
@@ -285,16 +284,16 @@ export const UI: Record<Locale, UiDictionary> = {
     },
   },
   en: {
-    brandTagline: 'Java Backends · React · AI & Automation',
+    brandTagline: 'Java Backend · React · Automation',
     skipToContent: 'Skip to main content',
     nav: [
-      { key: 'home', label: 'Home', slug: '', code: '01', transitionVariant: 'default' },
-      { key: 'projects', label: 'Projects', slug: 'projects', code: '02', transitionVariant: 'diagonal' },
-      { key: 'experience', label: 'Experience', slug: 'experience', code: '03', transitionVariant: 'stripes' },
-      { key: 'skills', label: 'Stack', slug: 'skills', code: '04', transitionVariant: 'cards' },
-      { key: 'about', label: 'About', slug: 'about', code: '05', transitionVariant: 'stripes' },
-      { key: 'services', label: 'Services', slug: 'services', code: '06', transitionVariant: 'diagonal' },
-      { key: 'contact', label: 'Contact', slug: 'contact', code: '07', transitionVariant: 'cards' },
+      { key: 'home', label: 'Home', slug: '', code: '01' },
+      { key: 'projects', label: 'Projects', slug: 'projects', code: '02' },
+      { key: 'experience', label: 'Experience', slug: 'experience', code: '03' },
+      { key: 'skills', label: 'Stack', slug: 'skills', code: '04' },
+      { key: 'about', label: 'About', slug: 'about', code: '05' },
+      { key: 'services', label: 'Services', slug: 'services', code: '06' },
+      { key: 'contact', label: 'Contact', slug: 'contact', code: '07' },
     ],
     controls: {
       languageLabel: 'Language',
@@ -303,42 +302,42 @@ export const UI: Record<Locale, UiDictionary> = {
     },
     home: {
       kicker: 'Victor Gabriel · Backend & Full-Stack',
-      headlineLine1: 'Java backends,',
-      headlineLine2: 'React interfaces &',
-      headlineAccent: 'practical automation.',
+      headlineLine1: 'I started in IT support,',
+      headlineLine2: 'now I write the systems',
+      headlineAccent: 'that cut out manual work.',
       summary:
-        "I'm Victor, a Systems Analysis and Development student at UTFPR in Brazil. I focus on Java and Spring Boot on the backend alongside React and TypeScript on the frontend. I also integrate AI tools into my daily workflow to speed up delivery, automate services, and prototype faster while solving real operational problems.",
+        "I'm Victor, I'm 21 and I study Systems Analysis and Development at UTFPR, in Brazil. I work mostly with Java and Spring Boot on the backend and React with TypeScript on the frontend. I also use AI to prototype and automate faster, without giving up tests and architecture. The projects I like most are the ones that start from a real problem at work.",
       specializationLabel: 'Overview',
       specializationText:
         'Java 21, Spring Boot, React, TypeScript, REST APIs, webhooks, WhatsApp/ERP integrations, PostgreSQL, Docker, and AI-assisted workflows.',
-      primaryCta: 'View Main Project',
+      primaryCta: 'See the main project',
       resumeCta: 'Download Resume (PDF)',
-      featuredTitle: 'Featured Project',
+      featuredTitle: 'Featured project',
       featuredSubtitle:
-        'A platform I built from scratch connecting WhatsApp confirmations, QR Code turnstile access, financial sync, and IT ticketing — used in real operations for ~3 months (cycle concluded).',
+        'A system I built from scratch that tied together WhatsApp appointment confirmations, QR Code access at the turnstiles, financial sync and IT tickets. It ran in real use for about 3 months and has since been shut down.',
       viewCaseStudy: 'View details',
       allProjectsCta: 'See all 7 projects',
       otherProjectsTitle: 'Completed projects',
       inDevTitle: 'In development & planning',
       trajectoryTitle: 'Experience & technical background',
       trajectorySubtitle:
-        'I started in IT support and infrastructure. Seeing repetitive manual processes up close pushed me into building software to fix operational bottlenecks.',
+        'I started in IT support and infrastructure. After watching the same manual tasks repeat every day, I began building software to take that work off people.',
       trajectoryCta: 'View full experience',
-      skillsTitle: 'Core Stack',
+      skillsTitle: 'Core stack',
       skillsSubtitle:
-        'Technologies and tools I work with every day across Java backends, relational databases, React UIs, Docker, and AI-assisted workflows.',
+        'What I use day to day: Java and relational databases on the backend, React on the frontend, Docker, and AI as a helper.',
       skillsCta: 'View full stack',
       contactTitle: "Let's talk",
       contactSubtitle:
-        'Available for Junior Backend or Junior Full-Stack Developer roles (Java, Spring Boot, React, TypeScript) as well as custom project work.',
+        "I'm looking for Junior Backend or Junior Full-Stack Developer roles (Java, Spring Boot, React, TypeScript). I also take on custom projects.",
       contactCta: 'Get in touch',
     },
     projects: {
       pageTitle: 'Projects',
       pageSubtitle:
-        'Systems built from real operational needs, independent products in active development, and planned product concepts.',
+        'Systems that came out of real problems at work, my own products in progress, and ideas that are still on paper.',
       introNote:
-        'Every entry here has a clear stage: systems built to solve real IT bottlenecks, active independent products on GitHub, and future product concepts in structured planning.',
+        'There are three kinds of projects here: systems I built for real IT needs, my own products in active development on GitHub, and concepts that are still in planning.',
       statusLabels: {
         'concluded-operation': 'Cycle concluded · ~3 months in real use',
         collaborative: 'Collaborative project',
@@ -348,16 +347,16 @@ export const UI: Record<Locale, UiDictionary> = {
       },
       flagshipBadge: 'Featured',
       secondaryBadge: 'Web & Edge',
-      problemLabel: 'The Problem',
-      solutionLabel: 'The Solution',
-      roleLabel: 'My Role',
-      stackLabel: 'Tech Stack',
+      problemLabel: 'The problem',
+      solutionLabel: 'The solution',
+      roleLabel: 'What I did',
+      stackLabel: 'Technologies',
       conceptScopeLabel: 'Pillars & Domain',
-      metricsLabel: 'Documented Results',
-      featuresLabel: 'Key Features',
-      differentiatorsLabel: 'Three Core Differentiators',
-      visualIdentityLabel: 'Original Identity & Visual Direction',
-      visionModulesLabel: 'Planned Scope & Modular Evolution',
+      metricsLabel: 'Results',
+      featuresLabel: 'Key features',
+      differentiatorsLabel: 'What sets it apart',
+      visualIdentityLabel: 'Visual identity',
+      visionModulesLabel: 'Planned scope',
       initialCoreLabel: 'Planned Initial Core',
       futureExpansionLabel: 'Future Expansion',
       architectureLabel: 'Architecture',
@@ -365,7 +364,7 @@ export const UI: Record<Locale, UiDictionary> = {
       implementedLabel: 'Implemented',
       inProgressLabel: 'In progress',
       plannedLabel: 'Planned next',
-      screenshotsLabel: 'System Screenshots',
+      screenshotsLabel: 'Screenshots',
       zoomHint: 'Expand',
       closeLightbox: 'Close',
       publicShowcaseLabel: 'View public showcase on GitHub',
@@ -376,31 +375,31 @@ export const UI: Record<Locale, UiDictionary> = {
       pageTitle: 'Experience',
       pageSubtitle:
         'My path from IT support and infrastructure into software engineering.',
-      highlightsLabel: 'Key activities & outcomes',
+      highlightsLabel: 'What I did',
       educationTitle: 'Education',
     },
     skills: {
       pageTitle: 'Stack & Tools',
       pageSubtitle:
-        'Languages, frameworks, databases, infrastructure, and AI-assisted engineering workflows I apply in practice.',
+        'Languages, frameworks, databases, infrastructure, and how I use AI in my projects.',
       primaryTier: 'Core stack',
       secondaryTier: 'Additional technologies used across projects',
     },
     services: {
-      pageTitle: 'Services & Projects',
+      pageTitle: 'Services',
       pageSubtitle:
-        'Where I can help with custom software development, API integrations, and practical workflow automation.',
+        'Where I can help: custom software, integrations between systems, and automation.',
       scopeNote:
-        "Tell me about the bottleneck or system you need and we'll map out a clean, practical way to build it.",
+        "Tell me what you need, or where manual work is piling up, and we'll figure out a simple way to build it.",
       ctaLabel: 'Start a conversation',
     },
     about: {
-      pageTitle: 'About Me',
+      pageTitle: 'About me',
       pageSubtitle:
-        '21, based in Ponta Grossa (Brazil), studying Systems Analysis & Development at UTFPR with a focus on backend, full-stack, and automation.',
+        "21, from Ponta Grossa (Brazil). I'm studying Systems Analysis & Development at UTFPR and working on backend, full-stack and automation.",
       bioTitle: 'How I got here',
       bioText:
-        'My technical foundation started early with an IT degree at SENAI, followed by Business Administration and Logistics — a mix that helps me understand real business workflows before writing code. I entered the field as an IT intern handling N1/N2 support, networking, and hardware maintenance. Watching manual tasks repeat every day led me to build tools to automate them: from a lightweight ticketing portal to full platforms in Java 21, Spring Boot, React, PostgreSQL, and Docker. Today I also weave AI tools into my daily engineering workflow to speed up prototyping, automate services, review code, and deliver faster without compromising tests or architecture.',
+        'I started early, with technical training in IT at SENAI, and later studied Business Administration and Logistics. That helps me understand how a business actually works before I write code. I entered the field as an IT intern doing N1/N2 support, networking and hardware maintenance. Seeing the same manual tasks repeat every day, I started building tools to automate them: first a simple ticketing portal, then full platforms in Java 21, Spring Boot, React, PostgreSQL and Docker. These days I also use AI in my daily work, to prototype, automate services and review code, but without giving up tests and good architecture.',
       educationTitle: 'Education',
       coursesTitle: 'Courses & Bootcamps',
       languagesTitle: 'Languages',
@@ -408,8 +407,8 @@ export const UI: Record<Locale, UiDictionary> = {
     contact: {
       pageTitle: 'Contact & Resume',
       pageSubtitle:
-        'Direct channels for junior engineering roles, freelance projects, or technical conversations.',
-      directChannels: 'Direct Channels',
+        'How to reach me about junior roles, freelance work, or just to talk tech.',
+      directChannels: 'Where to find me',
       emailLabel: 'Email',
       copyEmail: 'Copy email',
       copiedEmail: 'Copied',
@@ -420,10 +419,10 @@ export const UI: Record<Locale, UiDictionary> = {
       resumeAltNote: 'Portuguese version is also available for Brazilian teams.',
       availabilityTitle: 'Availability',
       availabilityText:
-        'My previous role ended in October 2026, and I am immediately available for Junior Backend or Junior Full-Stack Developer positions (Java, Spring Boot, React, TypeScript) — on-site, hybrid, or remote.',
+        'My last job ended in October 2026, so I can start right away on a Junior Backend or Junior Full-Stack Developer role (Java, Spring Boot, React, TypeScript), on-site, hybrid or remote.',
     },
     footer: {
-      note: 'Vito.dev — Software Engineering Portfolio.',
+      note: 'Vito.dev · Portfolio',
       rights: 'Victor Gabriel · Ponta Grossa, PR, Brazil',
     },
     notFound: {

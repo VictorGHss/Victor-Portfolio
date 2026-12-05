@@ -16,7 +16,7 @@ export default function CopyEmailButton({ email, copyLabel, copiedLabel }: CopyE
       setCopied(true);
       setTimeout(() => setCopied(false), 2200);
     } catch {
-      // Fallback: mailto link remains available next to this button
+      // Clipboard not available (older browser or insecure context); the mailto link next to the button still works
     }
   };
 
@@ -24,7 +24,7 @@ export default function CopyEmailButton({ email, copyLabel, copiedLabel }: CopyE
     <button
       type="button"
       onClick={handleCopy}
-      className="p3-btn p3-btn--secondary"
+      className="btn btn--secondary"
       aria-live="polite"
     >
       <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}>

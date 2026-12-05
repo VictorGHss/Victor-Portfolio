@@ -45,16 +45,16 @@ const detailHref = localizePath(locale, `projects/${project.slug}`);
   </div>
 
   <div class="proj-row__actions">
-    <a href={detailHref} class="p3-btn p3-btn--primary">
+    <a href={detailHref} class="btn btn--primary">
       <span>{t.home.viewCaseStudy}</span>
     </a>
     {project.liveUrl && (
-      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" class="p3-link">
+      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" class="text-link">
         {project.liveLabel ? project.liveLabel[locale] : 'Live'} ↗
       </a>
     )}
     {project.repoUrl && (
-      <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" class="p3-link">
+      <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" class="text-link">
         {project.repoLabel ? project.repoLabel[locale] : 'GitHub'} ↗
       </a>
     )}

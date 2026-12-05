@@ -44,10 +44,10 @@ const altResumeLabel = locale === 'pt-br' ? 'English Version (PDF)' : 'Versão e
         </div>
 
         <div class="contact-links">
-          <a href={PROFILE.githubUrl} target="_blank" rel="noopener noreferrer" class="p3-btn p3-btn--primary">
+          <a href={PROFILE.githubUrl} target="_blank" rel="noopener noreferrer" class="btn btn--primary">
             <span>{t.contact.githubLabel} — @{PROFILE.githubUsername} ↗</span>
           </a>
-          <a href={PROFILE.linkedinUrl} target="_blank" rel="noopener noreferrer" class="p3-btn p3-btn--secondary">
+          <a href={PROFILE.linkedinUrl} target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
             <span>{t.contact.linkedinLabel} ↗</span>
           </a>
         </div>
@@ -57,10 +57,10 @@ const altResumeLabel = locale === 'pt-br' ? 'English Version (PDF)' : 'Versão e
         <article class="contact-card surface-block" data-reveal>
           <h2 class="display-title contact-card__title">{t.contact.resumeTitle}</h2>
           <div class="resume-actions">
-            <a href={primaryResume} download class="p3-btn p3-btn--primary">
+            <a href={primaryResume} download class="btn btn--primary">
               <span>{t.contact.resumeDownload}</span>
             </a>
-            <a href={altResume} download class="p3-link">
+            <a href={altResume} download class="text-link">
               {altResumeLabel} ↓
             </a>
           </div>

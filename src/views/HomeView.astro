@@ -1,5 +1,5 @@
 ---
-import HeroCommandDeck, { type CommandBlade } from '../components/HeroCommandDeck';
+import HeroLinks, { type HeroLink } from '../components/HeroLinks';
 import { EXPERIENCE, SKILL_GROUPS } from '../data/portfolio';
 import { PROFILE } from '../data/profile';
 import { PROJECTS } from '../data/projects';
@@ -24,36 +24,36 @@ const primarySkills = SKILL_GROUPS.filter((g) => g.tier === 'primary');
 const resumeUrl = PROFILE.resumeFiles[locale];
 const flagshipRepoLabel = flagship.repoLabel ? flagship.repoLabel[locale] : t.projects.publicShowcaseLabel;
 
-const heroBlades: CommandBlade[] = [
+const heroLinks: HeroLink[] = [
   {
     code: '01',
     label: 'CTRLS ITSM',
-    meta: isPt ? 'PROJETO PRINCIPAL' : 'MAIN PROJECT',
+    meta: isPt ? 'Projeto principal' : 'Main project',
     href: localizePath(locale, `projects/${flagship.slug}`),
   },
   {
     code: '02',
-    label: isPt ? 'PROJETOS' : 'PROJECTS',
-    meta: isPt ? '7 PROJETOS' : '7 PROJECTS',
+    label: isPt ? 'Projetos' : 'Projects',
+    meta: isPt ? '7 projetos' : '7 projects',
     href: localizePath(locale, 'projects'),
   },
   {
     code: '03',
-    label: isPt ? 'EXPERIÊNCIA' : 'EXPERIENCE',
+    label: isPt ? 'Experiência' : 'Experience',
     meta: '2024 — 2026',
     href: localizePath(locale, 'experience'),
   },
   {
     code: '04',
-    label: isPt ? 'CURRÍCULO' : 'RESUME',
-    meta: isPt ? 'PDF · 1 PÁGINA' : '1-PAGE PDF',
+    label: isPt ? 'Currículo' : 'Resume',
+    meta: isPt ? 'PDF · 1 página' : '1-page PDF',
     href: resumeUrl,
     download: true,
   },
   {
     code: '05',
-    label: isPt ? 'CONTATO' : 'CONTACT',
-    meta: isPt ? 'CANAIS DIRETOS' : 'DIRECT LINKS',
+    label: isPt ? 'Contato' : 'Contact',
+    meta: isPt ? 'GitHub, LinkedIn, e-mail' : 'GitHub, LinkedIn, email',
     href: localizePath(locale, 'contact'),
   },
 ];
@@ -81,7 +81,7 @@ const tickerItems = [
       <h1 class="display-title hero__title">
         <span class="hero__line">{t.home.headlineLine1}</span>
         <span class="hero__line">{t.home.headlineLine2}</span>
-        <span class="hero__line-shard">
+        <span class="hero__line-accent">
           <span>{t.home.headlineAccent}</span>
         </span>
       </h1>
@@ -89,22 +89,22 @@ const tickerItems = [
       <p class="hero__summary">{t.home.summary}</p>
 
       <div class="hero__actions">
-        <a href={localizePath(locale, `projects/${flagship.slug}`)} class="p3-btn p3-btn--primary">
+        <a href={localizePath(locale, `projects/${flagship.slug}`)} class="btn btn--primary">
           <span>{t.home.primaryCta}</span>
         </a>
-        <a href={resumeUrl} download class="p3-btn p3-btn--secondary">
+        <a href={resumeUrl} download class="btn btn--secondary">
           <span>{t.home.resumeCta}</span>
         </a>
       </div>
     </div>
 
     <aside aria-label={t.home.specializationLabel}>
-      <HeroCommandDeck
+      <HeroLinks
         client:load
         fullName={PROFILE.fullName}
         location={PROFILE.location[locale]}
         education={PROFILE.education[locale]}
-        blades={heroBlades}
+        links={heroLinks}
         githubUrl={PROFILE.githubUrl}
         linkedinUrl={PROFILE.linkedinUrl}
         email={PROFILE.email}
@@ -113,11 +113,11 @@ const tickerItems = [
   </div>
 </section>
 
-<!-- Kinetic Tilted Ticker Band -->
-<div class="p3-ticker" aria-hidden="true">
-  <div class="p3-ticker__track">
+<!-- Faixa com as tecnologias principais -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
     {[...tickerItems, ...tickerItems].map((item) => (
-      <span class="p3-ticker__item">
+      <span class="ticker__item">
         {item} <em>✦</em>
       </span>
     ))}
@@ -133,7 +133,7 @@ const tickerItems = [
         <h2 class="display-title section-title">{flagship.name[locale]}</h2>
         <p class="section-subtitle">{t.home.featuredSubtitle}</p>
       </div>
-      <a href={localizePath(locale, 'projects')} class="p3-link">
+      <a href={localizePath(locale, 'projects')} class="text-link">
         {t.home.allProjectsCta} →
       </a>
     </div>
@@ -147,7 +147,6 @@ const tickerItems = [
 
         <p class="flagship__desc">{flagship.solution[locale]}</p>
 
-        <!-- High-Contrast Inverted Paper Slab Metrics -->
         {flagship.metrics && (
           <div class="flagship__metrics paper-slab">
             {flagship.metrics.slice(0, 3).map((metric) => (
@@ -162,11 +161,11 @@ const tickerItems = [
         <p class="flagship__stack">{flagship.stack.slice(0, 9).join(' · ')}</p>
 
         <div class="flagship__actions">
-          <a href={localizePath(locale, `projects/${flagship.slug}`)} class="p3-btn p3-btn--primary">
+          <a href={localizePath(locale, `projects/${flagship.slug}`)} class="btn btn--primary">
             <span>{t.home.viewCaseStudy}</span>
           </a>
           {flagship.repoUrl && (
-            <a href={flagship.repoUrl} target="_blank" rel="noopener noreferrer" class="p3-btn p3-btn--secondary">
+            <a href={flagship.repoUrl} target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
               <span>{flagshipRepoLabel} ↗</span>
             </a>
           )}
@@ -175,7 +174,6 @@ const tickerItems = [
 
       {flagship.screenshots && flagship.screenshots[0] && (
         <figure class="flagship__visual">
-          <div class="flagship__visual-tag">CASE // 01</div>
           <img
             src={flagship.screenshots[0].src}
             alt={flagship.screenshots[0].alt[locale]}
@@ -192,14 +190,14 @@ const tickerItems = [
       <h3 class="sub-kicker">{t.home.otherProjectsTitle}</h3>
       <div class="other-projects__list">
         {selectedProjects.map((project) => (
-          <a href={localizePath(locale, `projects/${project.slug}`)} class="project-blade">
-            <span class="project-blade__num">0{project.priority}</span>
-            <div class="project-blade__main">
-              <strong class="project-blade__title">{project.name[locale]}</strong>
-              <span class="project-blade__desc">{project.tagline[locale]}</span>
+          <a href={localizePath(locale, `projects/${project.slug}`)} class="project-row">
+            <span class="project-row__num">0{project.priority}</span>
+            <div class="project-row__main">
+              <strong class="project-row__title">{project.name[locale]}</strong>
+              <span class="project-row__desc">{project.tagline[locale]}</span>
             </div>
-            <span class="project-blade__stack">{project.stack.slice(0, 4).join(' · ')}</span>
-            <span class="project-blade__arrow" aria-hidden="true">→</span>
+            <span class="project-row__stack">{project.stack.slice(0, 4).join(' · ')}</span>
+            <span class="project-row__arrow" aria-hidden="true">→</span>
           </a>
         ))}
       </div>
@@ -236,10 +234,10 @@ const tickerItems = [
         <p class="section-subtitle">{t.home.trajectorySubtitle}</p>
       </div>
       <div class="section-header__links">
-        <a href={localizePath(locale, 'experience')} class="p3-link">
+        <a href={localizePath(locale, 'experience')} class="text-link">
           {t.home.trajectoryCta} →
         </a>
-        <a href={localizePath(locale, 'skills')} class="p3-link">
+        <a href={localizePath(locale, 'skills')} class="text-link">
           {t.home.skillsCta} →
         </a>
       </div>
@@ -260,7 +258,7 @@ const tickerItems = [
       </div>
 
       <div class="spec-list surface-block">
-        <div class="spec-list__header">ARSENAL // STACK</div>
+        <div class="spec-list__header">{t.home.skillsTitle}</div>
         {primarySkills.map((group) => (
           <div class="spec-row">
             <h3 class="spec-row__cat">{group.category[locale]}</h3>
@@ -281,10 +279,10 @@ const tickerItems = [
         <p class="cta-poster__subtitle">{t.home.contactSubtitle}</p>
       </div>
       <div class="cta-poster__actions">
-        <a href={localizePath(locale, 'contact')} class="p3-btn p3-btn--primary">
+        <a href={localizePath(locale, 'contact')} class="btn btn--primary">
           <span>{t.home.contactCta}</span>
         </a>
-        <a href={resumeUrl} download class="p3-btn p3-btn--secondary">
+        <a href={resumeUrl} download class="btn btn--secondary">
           <span>{t.home.resumeCta}</span>
         </a>
       </div>
@@ -315,10 +313,10 @@ const tickerItems = [
     bottom: 0.5rem;
     left: -1vw;
     font-family: var(--font-display);
-    font-size: clamp(5.5rem, 15vw, 13rem);
+    font-size: clamp(5rem, 13vw, 11rem);
     line-height: 0.82;
     color: transparent;
-    -webkit-text-stroke: 1.5px rgba(60, 226, 255, 0.07);
+    -webkit-text-stroke: 1.5px rgba(60, 226, 255, 0.05);
     transform: skewX(-8deg);
     pointer-events: none;
     user-select: none;
@@ -345,7 +343,7 @@ const tickerItems = [
     transform: skewX(-4deg);
   }
 
-  .hero__line-shard {
+  .hero__line-accent {
     display: inline-block;
     margin-top: 0.14em;
     padding: 0.14em 0.36em 0.12em 0.28em;
@@ -356,7 +354,7 @@ const tickerItems = [
     box-shadow: 7px 7px 0px var(--color-accent);
   }
 
-  .hero__line-shard > span {
+  .hero__line-accent > span {
     display: inline-block;
     transform: skewX(3deg);
   }
@@ -376,35 +374,35 @@ const tickerItems = [
     gap: 1rem;
   }
 
-  /* Tilted P3R × P5R Marquee Ribbon */
-  .p3-ticker {
+  /* Faixa de tecnologias: levemente inclinada e lenta */
+  .ticker {
     position: relative;
     z-index: 3;
     background: var(--color-electric-blue);
     border-top: 2px solid var(--color-pure-white);
     border-bottom: 3px solid var(--color-accent);
-    padding-block: 0.68rem;
-    transform: rotate(-1.3deg) scale(1.03);
+    padding-block: 0.55rem;
+    transform: rotate(-0.7deg) scale(1.02);
     overflow: hidden;
-    box-shadow: 0 12px 30px rgba(2, 6, 13, 0.65);
+    box-shadow: 0 10px 24px rgba(2, 6, 13, 0.5);
   }
 
-  .p3-ticker__track {
+  .ticker__track {
     display: flex;
     width: max-content;
     gap: 2rem;
-    animation: tickerSlide 28s linear infinite;
+    animation: tickerSlide 48s linear infinite;
   }
 
-  .p3-ticker__item {
+  .ticker__item {
     font-family: var(--font-display);
-    font-size: 1.15rem;
+    font-size: 1rem;
     letter-spacing: 0.08em;
     color: var(--color-pure-white);
     white-space: nowrap;
   }
 
-  .p3-ticker__item em {
+  .ticker__item em {
     font-style: normal;
     color: var(--color-cyan);
     margin-left: 1.5rem;
@@ -415,7 +413,7 @@ const tickerItems = [
     100% { transform: translateX(-50%); }
   }
 
-  /* Flagship Showcase */
+  /* Featured project */
   .flagship {
     display: grid;
     grid-template-columns: 1.12fr 1fr;
@@ -499,19 +497,6 @@ const tickerItems = [
     box-shadow: 12px 12px 0px var(--color-accent);
   }
 
-  .flagship__visual-tag {
-    position: absolute;
-    top: -12px;
-    right: 16px;
-    background: var(--color-accent);
-    color: var(--color-pure-white);
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 700;
-    padding: 0.18rem 0.65rem;
-    transform: skewX(-10deg);
-  }
-
   .flagship__visual img {
     width: 100%;
     height: auto;
@@ -540,7 +525,7 @@ const tickerItems = [
     border-left-color: var(--color-accent);
   }
 
-  /* Interactive Project Blades */
+  /* Other projects list */
   .other-projects {
     margin-bottom: var(--space-7);
   }
@@ -550,7 +535,7 @@ const tickerItems = [
     gap: 0.65rem;
   }
 
-  .project-blade {
+  .project-row {
     display: grid;
     grid-template-columns: 56px 1.2fr 0.8fr 32px;
     gap: var(--space-4);
@@ -568,14 +553,14 @@ const tickerItems = [
       box-shadow var(--duration-fast) var(--ease-pop);
   }
 
-  .project-blade:hover {
+  .project-row:hover {
     background: #0d2244;
     border-left-color: var(--color-accent);
     transform: translateX(8px);
     box-shadow: -6px 6px 0px var(--color-cyan);
   }
 
-  .project-blade__num {
+  .project-row__num {
     font-family: var(--font-display);
     font-size: 1.9rem;
     color: var(--color-cyan);
@@ -583,34 +568,34 @@ const tickerItems = [
     transform: skewX(-8deg);
   }
 
-  .project-blade:hover .project-blade__num {
+  .project-row:hover .project-row__num {
     color: var(--color-pure-white);
   }
 
-  .project-blade__main {
+  .project-row__main {
     display: grid;
     gap: 0.2rem;
   }
 
-  .project-blade__title {
+  .project-row__title {
     font-family: var(--font-heading);
     font-size: 1.2rem;
     color: var(--color-pure-white);
   }
 
-  .project-blade__desc {
+  .project-row__desc {
     color: var(--text-secondary);
     font-size: 0.92rem;
   }
 
-  .project-blade__stack {
+  .project-row__stack {
     font-family: var(--font-mono);
     font-size: 0.76rem;
     color: var(--text-muted);
     text-align: right;
   }
 
-  .project-blade__arrow {
+  .project-row__arrow {
     font-family: var(--font-mono);
     font-size: 1.15rem;
     font-weight: 700;
@@ -619,7 +604,7 @@ const tickerItems = [
     transition: transform var(--duration-fast) var(--ease-pop), color var(--duration-fast);
   }
 
-  .project-blade:hover .project-blade__arrow {
+  .project-row:hover .project-row__arrow {
     transform: translateX(4px);
     color: var(--color-accent);
   }
@@ -789,7 +774,7 @@ const tickerItems = [
     color: var(--text-secondary);
   }
 
-  /* Asymmetric Poster CTA */
+  /* Contact call to action */
   .cta-poster {
     padding: var(--space-6);
     background: linear-gradient(125deg, #0b2248 0%, #07152e 65%, #102b57 100%);
@@ -826,11 +811,11 @@ const tickerItems = [
       grid-template-columns: 1fr;
     }
 
-    .project-blade {
+    .project-row {
       grid-template-columns: 46px 1fr 24px;
     }
 
-    .project-blade__stack {
+    .project-row__stack {
       grid-column: 2;
       text-align: left;
     }
@@ -842,18 +827,9 @@ const tickerItems = [
       grid-template-columns: 1fr;
     }
 
-    .p3-ticker {
-      transform: rotate(-1deg) scale(1.02);
-    }
-
     .cta-poster {
       padding: var(--space-5);
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .p3-ticker__track {
-      animation: none;
-    }
-  }
 </style>

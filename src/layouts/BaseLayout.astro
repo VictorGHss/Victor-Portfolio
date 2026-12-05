@@ -67,11 +67,11 @@ const htmlLang = locale === 'pt-br' ? 'pt-BR' : 'en';
 
     <AmbientBackdrop />
 
-    <PageTransitionOverlay client:load transition:persist="p3-overlay" />
+    <PageTransitionOverlay client:load transition:persist="page-transition" />
 
     <HeaderNav
       client:load
-      transition:persist={`p3-header-${locale}`}
+      transition:persist={`site-header-${locale}`}
       locale={locale}
       currentPath={currentPath}
       navItems={t.nav}

@@ -1,5 +1,5 @@
 :root {
-  /* P3R Abyssal Ocean × P5R Graphic Contrast Palette */
+  /* Palette: dark blue base, cyan for links, red used sparingly as the accent */
   --color-midnight: #040b16;
   --color-midnight-elevated: #09172e;
   --color-deep-blue: #102b57;
@@ -9,7 +9,7 @@
   --color-pure-white: #ffffff;
   --color-accent: #ff2e54;
 
-  /* Hard-Edged Graphic Surfaces (zero blurry SaaS glass) */
+  /* Surfaces and borders */
   --surface-bg: var(--color-midnight);
   --surface-elevated: #09172e;
   --surface-deep: #0e2345;
@@ -18,19 +18,19 @@
   --border-strong: rgba(14, 124, 255, 0.65);
   --border-accent: rgba(255, 46, 84, 0.75);
 
-  /* Text Hierarchy */
+  /* Text */
   --text-primary: var(--color-ice-white);
   --text-secondary: #bfd4ee;
   --text-muted: #7e9bc0;
   --text-inverse: #040b16;
 
-  /* Expressive Poster & Editorial Typography */
+  /* Fonts: Anton for big titles, Space Grotesk for headings, DM Sans for body, JetBrains Mono for labels */
   --font-display: 'Anton', Impact, system-ui, sans-serif;
   --font-heading: 'Space Grotesk', system-ui, sans-serif;
   --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  /* Spacing Scale */
+  /* Spacing */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -45,26 +45,10 @@
   --container-max: 1220px;
   --header-height: 76px;
 
-  /* Hard Offset Graphic Shadows (P5R / P3R poster depth) */
-  --shadow-card: 7px 7px 0px rgba(14, 124, 255, 0.85);
-  --shadow-cyan: 7px 7px 0px #3ce2ff;
-  --shadow-accent: 7px 7px 0px #ff2e54;
-  --shadow-ink: 8px 8px 0px #02060d;
-
-  /* Razor-Sharp Polygon Cuts */
-  --clip-chamfer-sm: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
-  --clip-chamfer-md: polygon(0 0, 100% 0, calc(100% - 22px) 100%, 0 100%);
-  --clip-shard-btn: polygon(8px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
-  --clip-panel-cut: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%);
-
-  /* Fluid Kinetic Motion Curves */
+  /* Easing and durations */
   --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
   --ease-fluid: cubic-bezier(0.16, 1, 0.3, 1);
-  --duration-fast: 260ms;
-  --duration-base: 420ms;
-  --duration-menu-open: 880ms;
-  --duration-menu-close: 680ms;
-  --duration-transition: 1150ms;
-  --duration-ambient: 14s;
+  --duration-fast: 240ms;
+  --duration-base: 400ms;
 }

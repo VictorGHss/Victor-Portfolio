@@ -81,25 +81,25 @@ button {
   padding-block: var(--space-7);
 }
 
-/* Watermark Outlined Background Typography */
+/* Palavra grande e apagada no fundo de cada seção */
 .section-watermark {
   position: absolute;
   top: 1.2rem;
   right: -1vw;
   font-family: var(--font-display);
-  font-size: clamp(4.8rem, 12vw, 10.5rem);
+  font-size: clamp(4.2rem, 10vw, 8.5rem);
   line-height: 0.85;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: transparent;
-  -webkit-text-stroke: 1.5px rgba(60, 226, 255, 0.085);
+  -webkit-text-stroke: 1.5px rgba(60, 226, 255, 0.055);
   transform: skewX(-8deg);
   pointer-events: none;
   user-select: none;
   z-index: -1;
 }
 
-/* Editorial Persona-Inspired Kickers & Titles */
+/* Kickers and titles */
 .display-kicker {
   display: inline-flex;
   align-items: center;
@@ -177,7 +177,7 @@ button {
   font-size: 1.04rem;
 }
 
-/* Hard-Edged Graphic Panels */
+/* Panels */
 .surface-block {
   background: var(--surface-elevated);
   border: 1px solid rgba(60, 226, 255, 0.22);
@@ -203,8 +203,8 @@ button {
   pointer-events: none;
 }
 
-/* Kinetic P3R / P5R Shard Buttons */
-.p3-btn {
+/* Buttons */
+.btn {
   position: relative;
   isolation: isolate;
   display: inline-flex;
@@ -227,36 +227,36 @@ button {
     box-shadow var(--duration-fast) var(--ease-pop);
 }
 
-.p3-btn > * {
+.btn > * {
   transform: skewX(8deg);
 }
 
-.p3-btn--primary {
+.btn--primary {
   background: var(--color-pure-white);
   color: var(--text-inverse);
   box-shadow: 5px 5px 0px var(--color-electric-blue);
 }
 
-.p3-btn--primary:hover {
+.btn--primary:hover {
   background: var(--color-cyan);
   color: var(--text-inverse);
   transform: skewX(-8deg) translate(-3px, -3px);
   box-shadow: 8px 8px 0px var(--color-accent);
 }
 
-.p3-btn--primary:active {
+.btn--primary:active {
   transform: skewX(-8deg) translate(1px, 1px);
   box-shadow: 3px 3px 0px var(--color-electric-blue);
 }
 
-.p3-btn--secondary {
+.btn--secondary {
   background: var(--surface-deep);
   color: var(--color-ice-white);
   border: 1px solid rgba(60, 226, 255, 0.45);
   box-shadow: 4px 4px 0px rgba(4, 11, 22, 0.9);
 }
 
-.p3-btn--secondary:hover {
+.btn--secondary:hover {
   background: var(--color-electric-blue);
   color: var(--color-pure-white);
   border-color: var(--color-pure-white);
@@ -264,7 +264,7 @@ button {
   box-shadow: 7px 7px 0px var(--color-cyan);
 }
 
-.p3-link {
+.text-link {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -282,13 +282,13 @@ button {
     transform var(--duration-fast) var(--ease-snappy);
 }
 
-.p3-link:hover {
+.text-link:hover {
   color: var(--color-pure-white);
   border-bottom-color: var(--color-accent);
   transform: translateX(3px);
 }
 
-/* Sharp Geometric Status Tag */
+/* Status tag */
 .status-label {
   display: inline-flex;
   align-items: center;
@@ -331,16 +331,16 @@ button {
   background: var(--color-pure-white);
 }
 
-/* Progressive Scroll Reveal Utility */
+/* Scroll reveal */
 html.js-reveal [data-reveal]:not(.is-visible) {
   opacity: 0;
-  transform: translateY(22px);
+  transform: translateY(14px);
 }
 
 [data-reveal] {
   transition:
-    opacity 0.52s var(--ease-fluid),
-    transform 0.52s var(--ease-fluid);
+    opacity 0.4s var(--ease-fluid),
+    transform 0.4s var(--ease-fluid);
 }
 
 [data-reveal].is-visible {

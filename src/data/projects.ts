@@ -117,8 +117,8 @@ export const PROJECTS: Project[] = [
     },
     solution: {
       'pt-br':
-        'Desenvolvi o sistema do zero em Java 21 (com Virtual Threads) e Spring Boot 3, estruturado em 18 módulos na Arquitetura Hexagonal e 55 migrações no Flyway. Ele rodou em operação real por cerca de três meses e hoje está desativado — o ciclo operacional foi encerrado e tanto o ambiente quanto os dados foram removidos. O showcase público no GitHub reúne a arquitetura, diagramas, OpenAPI, painéis do Grafana e amostras de código.',
-      en: 'I built the platform from scratch in Java 21 (with Virtual Threads) and Spring Boot 3, organized into 18 Hexagonal Architecture modules and 55 Flyway migrations. It ran in real operations for roughly three months and is now deactivated — both the environment and operational data were removed at the end of its cycle. The public GitHub showcase documents the architecture, diagrams, OpenAPI specs, Grafana dashboards, and code samples.',
+        'Fiz o sistema do zero em Java 21 (com Virtual Threads) e Spring Boot 3, com 18 módulos em Arquitetura Hexagonal e 55 migrações no Flyway. Ele rodou em uso real por cerca de três meses e hoje está desativado: o ciclo foi encerrado e tanto o ambiente quanto os dados foram removidos. O showcase público no GitHub reúne a arquitetura, diagramas, OpenAPI, painéis do Grafana e amostras de código.',
+      en: 'I built the system from scratch in Java 21 (with Virtual Threads) and Spring Boot 3, with 18 modules in Hexagonal Architecture and 55 Flyway migrations. It ran in real use for about three months and is now deactivated: the cycle ended and both the environment and the data were removed. The public GitHub showcase documents the architecture, diagrams, OpenAPI specs, Grafana dashboards, and code samples.',
     },
     role: {
       'pt-br':
@@ -742,8 +742,8 @@ export const PROJECTS: Project[] = [
     },
     solution: {
       'pt-br':
-        'O Tocaí é um projeto futuro em fase de concepção e planejamento pensado como uma iniciativa de MusicTech/EdTech com potencial para evoluir até um ecossistema completo de aprendizado e prática musical. Em vez de tentar entregar tudo de uma vez, o produto está sendo desenhado para crescer de forma modular e progressiva — unindo progressão clara, prática real no instrumento e uma identidade visual marcante.',
-      en: 'Tocaí is a future MusicTech/EdTech initiative currently in the conception and planning stage, envisioned with the potential to grow into a complete ecosystem for music learning and practice. Rather than trying to ship everything at once, the product is being designed for modular, progressive evolution — combining structured progression, real-instrument practice, and a distinctive visual identity.',
+        'O Tocaí é um projeto futuro, ainda em concepção e planejamento, pensado como uma iniciativa de MusicTech/EdTech que pode crescer até virar um ecossistema completo de aprendizado e prática musical. Em vez de tentar entregar tudo de uma vez, estou desenhando o produto para crescer aos poucos, em módulos, unindo progressão clara, prática real no instrumento e uma identidade visual marcante.',
+      en: 'Tocaí is a future MusicTech/EdTech initiative, still in conception and planning, that could grow into a complete ecosystem for learning and practicing music. Rather than trying to ship everything at once, I am designing it to grow step by step, in modules, combining structured progression, real-instrument practice, and a distinctive visual identity.',
     },
     role: {
       'pt-br':

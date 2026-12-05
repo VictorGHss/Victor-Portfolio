@@ -60,8 +60,8 @@ export const EXPERIENCE: ExperienceItem[] = [
     },
     summary: {
       'pt-br':
-        'Cuidei da infraestrutura, redes e suporte N1/N2 no dia a dia. Em paralelo, desenvolvi e coloquei em operação o CTRLS-ITSM para automatizar agendamentos, portaria e chamados internos — o sistema rodou em ambiente real por cerca de três meses antes de ter seu ciclo encerrado e ser desativado.',
-      en: 'Handled daily infrastructure, networking, and N1/N2 support. Alongside that, I built and deployed CTRLS-ITSM to automate scheduling, reception access, and internal ticketing — running in real operations for around three months before its cycle concluded and it was deactivated.',
+        'No dia a dia cuidei da infraestrutura, das redes e do suporte N1/N2. Em paralelo, desenvolvi o CTRLS-ITSM e o coloquei no ar para automatizar agendamentos, portaria e chamados internos. O sistema rodou em uso real por cerca de três meses, até ser encerrado e desativado.',
+      en: 'Day to day I handled infrastructure, networking and N1/N2 support. On the side, I built CTRLS-ITSM and put it into production to automate scheduling, reception access and internal tickets. It ran in real use for about three months, until it was shut down and deactivated.',
     },
     highlights: {
       'pt-br': [
@@ -315,8 +315,8 @@ export const SERVICES: ServiceItem[] = [
     },
     summary: {
       'pt-br':
-        'Conexão entre ERPs, financeiro, webhooks assíncronos e rotinas assistidas por IA para acelerar processos operacionais e eliminar retrabalho manual.',
-      en: 'Connecting ERPs, financial APIs, asynchronous webhooks, and AI-assisted workflows to speed up operations and eliminate manual data entry.',
+        'Integração entre ERPs, financeiro e webhooks assíncronos, mais rotinas com apoio de IA, para agilizar processos e acabar com o retrabalho manual.',
+      en: 'Connecting ERPs, financial APIs and asynchronous webhooks, plus AI-assisted routines, to speed up processes and end manual data entry.',
     },
     proof: {
       'pt-br': 'Referências: integrações com Feegow, Conta Azul V2, catracas GerAcesso, Discord e camada de IA com controles no Job Hunter.',
@@ -334,8 +334,8 @@ export const SERVICES: ServiceItem[] = [
     },
     summary: {
       'pt-br':
-        'Fluxos de confirmação, lembretes, envio de QR Codes e roteamento de atendimento integrados diretamente ao sistema interno da operação.',
-      en: 'Confirmation flows, reminders, QR Code delivery, and queue routing connected directly to your internal platform.',
+        'Confirmações, lembretes, envio de QR Codes e roteamento de atendimento, tudo ligado ao sistema interno da empresa.',
+      en: 'Confirmations, reminders, QR Code delivery and queue routing, all connected to your internal system.',
     },
     proof: {
       'pt-br': 'Referências: +10.000 mensagens processadas via Take Blip e experiência prática com Digisac.',
@@ -353,8 +353,8 @@ export const SERVICES: ServiceItem[] = [
     },
     summary: {
       'pt-br':
-        'Painéis administrativos, formulários dinâmicos com geração de PDF e páginas leves na Cloudflare Edge otimizadas para acesso via celular e QR Code.',
-      en: 'Admin panels, dynamic forms with automated PDF exports, and fast Cloudflare Edge pages built for mobile QR Code access.',
+        'Painéis administrativos, formulários dinâmicos com geração de PDF e páginas leves na Cloudflare Edge, pensadas para abrir bem no celular a partir de um QR Code.',
+      en: 'Admin panels, dynamic forms with PDF export, and light Cloudflare Edge pages built to open well on a phone from a QR Code.',
     },
     proof: {
       'pt-br': 'Referências: CTRLS Forms (React + Vite + Nginx) e Portal Clínico (Next.js na Cloudflare Pages).',

@@ -1,6 +1,5 @@
 ---
 import { LOCALES, type Locale } from '../../i18n/config';
-import { UI } from '../../i18n/ui';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import HomeView from '../../views/HomeView.astro';
 
@@ -9,12 +8,14 @@ export function getStaticPaths() {
 }
 
 const locale = Astro.params.lang as Locale;
-const t = UI[locale];
 const title =
   locale === 'pt-br'
     ? 'Vito.dev | Victor Gabriel — Dev Backend Java, React & Automações'
     : 'Vito.dev | Victor Gabriel — Java Backend, React & Automation Dev';
-const description = t.home.summary;
+const description =
+  locale === 'pt-br'
+    ? 'Victor Gabriel, estudante de ADS na UTFPR. Dev backend júnior com Java e Spring Boot, React e TypeScript no frontend.'
+    : 'Victor Gabriel, ADS student at UTFPR. Junior backend dev working with Java and Spring Boot, plus React and TypeScript on the frontend.';
 ---
 
 <BaseLayout locale={locale} title={title} description={description}>

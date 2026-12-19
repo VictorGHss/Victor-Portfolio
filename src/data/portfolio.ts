@@ -124,8 +124,8 @@ export const EXPERIENCE: ExperienceItem[] = [
 export const EDUCATION: EducationItem[] = [
   {
     period: {
-      'pt-br': 'Previsão de Conclusão: 2027',
-      en: 'Expected graduation: 2027',
+      'pt-br': 'Previsão de Conclusão: julho de 2028',
+      en: 'Expected graduation: July 2028',
     },
     degree: {
       'pt-br': 'Tecnólogo em Análise e Desenvolvimento de Sistemas',

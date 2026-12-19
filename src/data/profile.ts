@@ -12,8 +12,8 @@ export const PROFILE = {
     en: 'Ponta Grossa, PR — Brazil',
   },
   education: {
-    'pt-br': 'Tecnólogo em Análise e Desenvolvimento de Sistemas — UTFPR (Prev. 2027)',
-    en: 'Technology Degree in Systems Analysis and Development — UTFPR (Expected 2027)',
+    'pt-br': 'Tecnólogo em Análise e Desenvolvimento de Sistemas — UTFPR (Prev. jul/2028)',
+    en: 'Technology Degree in Systems Analysis and Development — UTFPR (Expected Jul 2028)',
   },
   resumeFiles: {
     'pt-br': '/resume/victor-gabriel-cv-pt-br.pdf',
